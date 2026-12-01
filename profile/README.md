@@ -493,8 +493,8 @@ The route must implement the current load object of the provider nodes.
 }
 ```
 
-**servers** - servers IPs
-**load** - load percent   
+**servers** - servers IPs. 
+**load** - load percent.    
 
 ## URL schema
 
