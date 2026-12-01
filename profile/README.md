@@ -477,8 +477,10 @@ The route must implement the current load object of the provider nodes.
     }
   ]
 }
+```
 
 **Example**
+```json
 {
   "success": true,
   "msg": "",
@@ -489,6 +491,7 @@ The route must implement the current load object of the provider nodes.
     }
   ]
 }
+```
 
 **servers** - servers IPs
 **load** - load percent   
