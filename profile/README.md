@@ -3,7 +3,7 @@
   xbit
 </h1>
 
-Application introduces a fundamentally new approach to VPN connectivity. The xbit client enables VPN providers to deliver a complete end-to-end user experience, from a unified account across all devices with seamless synchronization to VPN connection, and also connected devices control; providers store; posts and notifications; payment processing.
+Application introduces a fundamentally new approach to VPN connectivity. The xbit client enables VPN providers to deliver a complete end-to-end user experience, from a unified account across all devices with seamless synchronization to VPN connection, and also connected devices control; providers store; nodes load; posts and notifications; payment processing.
 
 You can use xbit as a provider with a fully implemented API, or for a regular key import without the API.
 
@@ -461,6 +461,37 @@ The route must implement the purchase of traffic and return a link to the invoic
   ]
 }
 ```
+
+### Get nodes load API
+The route must implement the current load object of the provider nodes.
+
+**Response body**
+```json
+{
+  "success": [boolean],
+  "msg": [string|nullable],
+  "data": [
+    {
+      "load": [number|required],
+      "servers": [array|nullable]
+    }
+  ]
+}
+
+**Example**
+{
+  "success": true,
+  "msg": "",
+  "data": [
+    {
+      "load": 40,
+      "servers": ["140.222.126.122", "124.17.5.30"]
+    }
+  ]
+}
+
+**servers** - servers IPs
+**load** - load percent   
 
 ## URL schema
 
