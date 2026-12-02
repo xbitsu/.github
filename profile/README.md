@@ -291,15 +291,18 @@ The route must return the list of the user's subscriptions.
 }
 ```
 
+```
+tariff_id - your unique tariff ID.
+```
+
 **Subscription (profile) response headers**
 ```
-profile-title: Server Title
+profile-title: Server Name
 subscription-userinfo: upload=999; download=999; total=999; expired=946663200
 ```
 
 ```
-tariff_id - your unique tariff ID.
-subscription-userinfo - upload, download, total - bytes, expired - timestamp.
+subscription-userinfo - upload, download, total - bytes; expired - timestamp.
 ```
 
 ### Delete subscription API
