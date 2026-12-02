@@ -463,7 +463,11 @@ The route must implement the purchase of traffic and return a link to the invoic
 ```
 
 ### Get nodes load API
-The route must implement the current load object of the provider nodes.
+The route must implement the current load object of the provider nodes. 
+
+**Indicators**
+**>= 80%** - yellow
+**>= 95%** - red
 
 **Response body**
 ```json
@@ -487,13 +491,13 @@ The route must implement the current load object of the provider nodes.
   "data": [
     {
       "load": 40,
-      "servers": ["140.222.126.122", "124.17.5.30"]
+      "servers": ["USA", "India - Gaming Server"]
     }
   ]
 }
 ```
 
-**servers** - servers IPs. 
+**servers** - server names. 
 **load** - load percent.    
 
 ## URL schema
