@@ -86,7 +86,9 @@ Accept: application/json
 ```
 
 **success** - flag indicating whether the request succeeded or failed.
+
 **msg** - message that should be shown to the user after the request is executed.
+
 **data** - payload data.
 
 ### Add provider
@@ -204,7 +206,9 @@ The route must return the provider's current tariffs. xbit calls it when loading
 ```
 
 **month** - a time-based subscription. 
+
 **traffic** - extra traffic. 
+
 **tariff_id** - the same value returned by *Get subscriptions* for that subscription.
 
 ### Delete provider API
@@ -294,6 +298,7 @@ subscription-userinfo: upload=999; download=999; total=999; expired=946663200
 ```
 
 **tariff_id** - your unique tariff ID.
+
 **subscription-userinfo** - upload, download, total - bytes, expired - timestamp.
 
 ### Delete subscription API
@@ -466,7 +471,9 @@ The route must implement the purchase of traffic and return a link to the invoic
 The route must implement the current load object of the provider nodes. 
 
 **Indicators**
+
 **>= 80%** - yellow
+
 **>= 95%** - red
 
 **Response body**
@@ -498,6 +505,7 @@ The route must implement the current load object of the provider nodes.
 ```
 
 **servers** - server names. 
+
 **load** - load percent.    
 
 ## URL schema
