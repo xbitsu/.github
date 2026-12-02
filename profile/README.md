@@ -301,6 +301,10 @@ profile-title: Server Name
 subscription-userinfo: upload=999; download=999; total=999; expired=946663200
 ```
 
+```
+subscription-userinfo - upload, download, total - bytes; expired - timestamp.
+```
+
 ### Delete subscription API
 The route must implement the deletion of each individual subscription.
 
