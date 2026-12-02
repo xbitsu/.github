@@ -471,10 +471,10 @@ The route must implement the purchase of traffic and return a link to the invoic
 The route must implement the current load object of the provider nodes. 
 
 **Indicators**
-
-**>= 80%** - yellow
-
-**>= 95%** - red
+```
+>= 80% - yellow
+>= 95% - red
+```
 
 **Response body**
 ```json
@@ -504,9 +504,10 @@ The route must implement the current load object of the provider nodes.
 }
 ```
 
-**servers** - server names. 
-
-**load** - load percent.    
+```
+servers - server names. 
+load - load percent. 
+```   
 
 ## URL schema
 
