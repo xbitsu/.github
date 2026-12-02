@@ -85,11 +85,11 @@ Accept: application/json
 }
 ```
 
-**success** - flag indicating whether the request succeeded or failed.
-
-**msg** - message that should be shown to the user after the request is executed.
-
-**data** - payload data.
+```
+success - flag indicating whether the request succeeded or failed.
+msg - message that should be shown to the user after the request is executed.
+data - payload data.
+```
 
 ### Add provider
 The route must implement the standard registration on your website (bot), create a user account, optionally create a trial key, and perform any additional actions specific to the particular provider.
@@ -205,11 +205,11 @@ The route must return the provider's current tariffs. xbit calls it when loading
 }
 ```
 
-**month** - a time-based subscription. 
-
-**traffic** - extra traffic. 
-
-**tariff_id** - the same value returned by *Get subscriptions* for that subscription.
+```
+month - a time-based subscription. 
+traffic - extra traffic. 
+tariff_id - the same value returned by *Get subscriptions* for that subscription.
+```
 
 ### Delete provider API
 The route must implement the deletion of a user from the provider.
@@ -297,9 +297,10 @@ profile-title: Server Title
 subscription-userinfo: upload=999; download=999; total=999; expired=946663200
 ```
 
-**tariff_id** - your unique tariff ID.
-
-**subscription-userinfo** - upload, download, total - bytes, expired - timestamp.
+```
+tariff_id - your unique tariff ID.
+subscription-userinfo - upload, download, total - bytes, expired - timestamp.
+```
 
 ### Delete subscription API
 The route must implement the deletion of each individual subscription.
